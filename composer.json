@@ -1,0 +1,41 @@
+{
+  "name": "dwoodard/ghl",
+  "description": "Laravel GoHighLevel API integration package",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.1",
+    "laravel/framework": "^11.0|^12.0|^13.0",
+    "illuminate/http": "^11.0|^12.0|^13.0"
+  },
+  "require-dev": {
+    "pestphp/pest": "^2.0|^3.0|^4.0",
+    "phpunit/phpunit": "^10.0|^11.0|^12.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Dwoodard\\GHL\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Dwoodard\\GHL\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Dwoodard\\GHL\\Providers\\GHLServiceProvider"
+      ],
+      "aliases": {
+        "GHL": "Dwoodard\\GHL\\Facades\\GHL"
+      }
+    }
+  },
+  "authors": [
+    {
+      "name": "Dustin Woodard",
+      "email": "dustin@insightwebtechnologies.com"
+    }
+  ]
+}
