@@ -117,7 +117,7 @@ describe('Contacts Resource', function () {
 
         it('throws exception if user has no email property', function () {
             expect(fn () => GHL::contacts()->findByUser((object) ['name' => 'John']))
-                ->toThrow(\InvalidArgumentException::class);
+                ->toThrow(InvalidArgumentException::class);
         });
     });
 

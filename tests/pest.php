@@ -1,7 +1,5 @@
 <?php
 
-use Illuminate\Foundation\Testing\RefreshDatabase;
-
 /*
 |--------------------------------------------------------------------------
 | Test Case
@@ -16,9 +14,9 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 uses()
     ->beforeEach(function () {
         // Publish the config so tests can use it
-        if (!file_exists(config_path('ghl.php'))) {
+        if (! file_exists(config_path('ghl.php'))) {
             copy(
-                __DIR__ . '/../config/ghl.php',
+                __DIR__.'/../config/ghl.php',
                 config_path('ghl.php')
             );
         }
